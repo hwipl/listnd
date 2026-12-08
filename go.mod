@@ -3,8 +3,8 @@ module github.com/hwipl/listnd
 go 1.26.0
 
 require (
-	github.com/gopacket/gopacket v1.7.7
-	github.com/hwipl/packet-go v0.0.0-20261111201038-ad5ca770f961
+	github.com/gopacket/gopacket v1.8.1
+	github.com/hwipl/packet-go v0.0.0-20261205102809-dba658ab8bda
 )
 
 require (

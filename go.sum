@@ -1,7 +1,7 @@
-github.com/gopacket/gopacket v1.7.7 h1:9MaMKsjcFCnUVPI9CHp/ZDhu1SSV+rs0THQ2ztRAqmE=
-github.com/gopacket/gopacket v1.7.7/go.mod h1:QKowPlTLrQU2rqV5C5I14Aoaid3l8da3kbddibc/Wgk=
-github.com/hwipl/packet-go v0.0.0-20261111201038-ad5ca770f961 h1:PCRJ3TOt6OA3L6KqHFQbAc/CCZsJL9Np/8n32zvNBXc=
-github.com/hwipl/packet-go v0.0.0-20261111201038-ad5ca770f961/go.mod h1:VCHWC9495QXF8sZzfSBmIHZPxYd89rqSSk/oQyJOWik=
+github.com/gopacket/gopacket v1.8.1 h1:QFijl78RTLywawsF+0JWcYx821Spqq0KPA99aUnW8w8=
+github.com/gopacket/gopacket v1.8.1/go.mod h1:QKowPlTLrQU2rqV5C5I14Aoaid3l8da3kbddibc/Wgk=
+github.com/hwipl/packet-go v0.0.0-20261205102809-dba658ab8bda h1:11N5+FGCXdLajgAwiWuWIqQTOotl1YUWUOs2Py4GBVs=
+github.com/hwipl/packet-go v0.0.0-20261205102809-dba658ab8bda/go.mod h1:gUiJKGHsS6AxE9rwjViE/VUUv4x3QI07WHAxd1myOGM=
 github.com/vishvananda/netlink v1.1.0 h1:1iyaYNBLmP6L0220aDnYQpo1QEV4t4hJ+xEEhhJH8j0=
 github.com/vishvananda/netlink v1.1.0/go.mod h1:cTgwzPIzzgDAYoQrMm0EdrjRUBkTqKYppBueQtXaqoE=
 github.com/vishvananda/netns v0.0.0-20211101163701-50045581ed74 h1:gga7acRE695APm9hlsSMoOoE65U4/TcqNj90mc69Rlg=
